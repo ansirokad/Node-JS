@@ -1,0 +1,282 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap");
+
+.bl-page {
+  font-family: "Montserrat", sans-serif;
+  color: #222;
+}
+
+/* Sidebar */
+.bl-sidebar {
+  padding-top: 40px;
+  padding-left: 6%;
+}
+
+.bl-widget {
+  margin-bottom: 44px;
+}
+
+.bl-widget-title {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0 0 26px;
+}
+
+.bl-links li {
+  margin-bottom: 16px;
+}
+
+.bl-links a {
+  color: #222;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.bl-links a:hover {
+  color: #72bef7;
+}
+
+.bl-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 14px;
+}
+
+.bl-tags a,
+.bl-post-tags a {
+  color: #000;
+  font-size: 0.75rem;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.bl-tags a:hover,
+.bl-post-tags a:hover {
+  color: #72bef7;
+}
+
+/* Post list */
+.bl-filter {
+  margin: 30px 0 0;
+  font-size: 0.9rem;
+}
+
+.bl-post {
+  display: flex;
+  gap: 24px;
+  margin-top: 40px;
+  align-items: flex-start;
+}
+
+.bl-post-img {
+  flex-shrink: 0;
+  width: 240px;
+  height: 240px;
+  background: #f5f5f5;
+  overflow: hidden;
+}
+
+.bl-post-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.bl-post:hover .bl-post-img img {
+  transform: scale(1.05);
+}
+
+.bl-post-body {
+  min-width: 0;
+}
+
+.bl-post-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bl-post-title a {
+  color: #000;
+  text-decoration: none;
+}
+
+.bl-post-title a:hover {
+  color: #72bef7;
+}
+
+.bl-post-excerpt {
+  font-size: 0.85rem;
+  line-height: 1.55;
+  margin: 0 0 12px;
+}
+
+.bl-post-meta {
+  font-size: 0.8rem;
+  margin: 0 0 12px;
+}
+
+.bl-date {
+  text-transform: uppercase;
+  font-weight: 500;
+  margin-right: 12px;
+}
+
+.bl-comments {
+  color: #72bef7;
+  text-transform: uppercase;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Button */
+.bl-btn {
+  display: inline-block;
+  background: #72bef7;
+  color: #fff;
+  border: none;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 11px 20px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.bl-btn:hover {
+  background: #55abee;
+  color: #fff;
+}
+
+.bl-back {
+  color: #000;
+  text-decoration: none;
+}
+
+/* Detail */
+.bl-hero {
+  margin-top: 40px;
+  background: #f5f5f5;
+}
+
+.bl-hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.bl-detail-title {
+  font-size: 1.05rem;
+  font-weight: 500;
+  margin: 18px 0 20px;
+}
+
+.bl-content p {
+  font-size: 0.88rem;
+  line-height: 1.65;
+  margin: 0 0 18px;
+}
+
+.bl-post-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  margin: 20px 0 26px;
+}
+
+.bl-nav {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.bl-count {
+  font-size: 0.85rem;
+  margin: 0 0 16px;
+}
+
+.bl-comment {
+  border-bottom: 1px solid #eee;
+  padding: 12px 0;
+  font-size: 0.85rem;
+}
+
+.bl-comment p {
+  margin: 6px 0 0;
+}
+
+.bl-comment-date {
+  margin-left: 12px;
+  color: #888;
+  font-size: 0.75rem;
+}
+
+.bl-leave {
+  font-size: 0.85rem;
+  margin: 18px 0 22px;
+}
+
+/* Comment form */
+.bl-form label {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+}
+
+.bl-form input,
+.bl-form textarea {
+  width: 100%;
+  background: #f7f7f7;
+  border: none;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.bl-form input:focus,
+.bl-form textarea:focus {
+  outline: none;
+  background: #f1f1f1;
+}
+
+.bl-form-row {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.bl-form-row > div {
+  flex: 1 1 200px;
+  max-width: 280px;
+}
+
+/* Mobile */
+@media (max-width: 991px) {
+  .bl-sidebar {
+    padding: 20px 12px 0;
+  }
+}
+
+@media (max-width: 575px) {
+  .bl-post {
+    flex-direction: column;
+  }
+
+  .bl-post-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  .bl-post-title {
+    white-space: normal;
+  }
+}

@@ -1,0 +1,111 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap");
+
+.hero {
+  font-family: "Montserrat", sans-serif;
+  background-color: #f7f7f7;
+  height: 590px;
+  overflow: hidden;
+}
+
+/* Text */
+.hero-text {
+  padding-left: 8%;
+}
+
+.hero-title {
+  font-weight: 300;
+  font-size: 3.5rem;
+  line-height: 1.2;
+  color: #000;
+  max-width: 720px;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  background-color: #72bef7;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  padding: 15px 46px;
+  border-radius: 3px;
+}
+
+.hero-btn:hover {
+  background-color: #55abee;
+  color: #fff;
+}
+
+/* Background Image Slider */
+.hero-slider {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.hero-img {
+  position: absolute;
+  inset: 0;
+
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+}
+
+.hero-img.active {
+  opacity: 1;
+}
+
+/* Arrows */
+.hero-arrows {
+  position: absolute;
+  right: 40px;
+  bottom: 50px;
+  display: flex;
+  gap: 25px;
+  z-index: 2;
+}
+
+.hero-arrows button {
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  color: #000;
+  cursor: pointer;
+  padding: 0;
+}
+
+.hero-arrows button:hover {
+  color: #72bef7;
+}
+
+/* Mobile */
+@media (max-width: 991px) {
+  .hero {
+    height: auto;
+    padding-bottom: 40px;
+  }
+
+  .hero-slider {
+    position: relative;
+    height: 320px;
+  }
+
+  .hero-text {
+    padding: 20px 30px;
+    text-align: center;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-arrows {
+    right: 20px;
+    bottom: 10px;
+  }
+}

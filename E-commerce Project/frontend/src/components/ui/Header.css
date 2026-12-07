@@ -1,0 +1,162 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap");
+
+/* Everything is scoped under .site-header so Bootstrap can never override it,
+   no matter which stylesheet loads first. */
+
+.site-header {
+  --brand-blue: #6ebcf5;
+  --text-dark: #111;
+  --field-bg: #f7f7f7;
+
+  font-family: "Montserrat", Arial, sans-serif;
+  color: var(--text-dark);
+  background: #fff;
+  padding-bottom: 20px;
+  margin: 0 8px;            /* side space (Bootstrap removes body margin) */
+}
+
+/* ---------- Top bar ---------- */
+.site-header .top-bar {
+  height: 40px;
+  padding: 0 12px 0 4px;
+  border-bottom: 1px solid #f4f4f4;
+}
+
+.site-header .top-text {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-dark);
+  text-decoration: none;
+  line-height: 1;
+}
+
+.site-header .top-link:hover { color: var(--brand-blue); }
+
+.site-header .currency-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  margin-left: 40px;
+  cursor: pointer;
+}
+
+/* ---------- Logo / search / cart ---------- */
+.site-header .main-row {
+  padding: 18px 1px 0 4px;
+}
+
+.site-header .logo-mark {
+  position: relative;
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  background: var(--brand-blue);
+  border-radius: 8px;
+}
+
+.site-header .logo-ring {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 26px;
+  height: 26px;
+  border: 7px solid #fff;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.site-header .search-form {
+  margin: 0 112px 0 160px;
+}
+
+.site-header .search-input {
+  height: 44px;
+  background: var(--field-bg);
+  border: 0;
+  border-radius: 0;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  padding: 0 13px;
+  box-shadow: none;
+}
+
+.site-header .search-input::placeholder { color: #757575; }
+
+.site-header .search-input:focus {
+  background: var(--field-bg);
+  box-shadow: inset 0 0 0 2px var(--brand-blue);
+}
+
+.site-header .search-btn {
+  flex: 0 0 130px;
+  height: 44px;
+  padding: 0;
+  background: var(--brand-blue);
+  color: #fff;
+  border: 0;
+  border-radius: 0 3px 3px 0;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.site-header .search-btn:hover,
+.site-header .search-btn:focus,
+.site-header .search-btn:active {
+  background: #55aaec;
+  color: #fff;
+  border: 0;
+}
+
+.site-header .cart-link {
+  color: var(--text-dark);
+  text-decoration: none;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.site-header .cart-link strong {
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-right: 6px;
+}
+
+.site-header .cart-count {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.site-header .cart-link:hover { color: var(--brand-blue); }
+
+/* ---------- Navigation ---------- */
+.site-header .main-nav {
+  list-style: none;
+  margin: 0;
+  padding: 40px 70px 0 52px;
+}
+
+.site-header .main-nav-link {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-dark);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.site-header .main-nav-link:hover,
+.site-header .main-nav-link.active { color: var(--brand-blue); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 991.98px) {
+  .site-header .main-row { flex-wrap: wrap; row-gap: 14px; justify-content: space-between; }
+  .site-header .search-form { order: 3; flex: 0 0 100%; margin: 0; }
+  .site-header .main-nav { padding: 24px 12px 0; flex-wrap: wrap; justify-content: center !important; gap: 14px 24px; }
+  .site-header .top-text { font-size: 10px; }
+}

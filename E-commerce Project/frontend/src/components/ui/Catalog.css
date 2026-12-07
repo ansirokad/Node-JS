@@ -1,0 +1,199 @@
+/* Catalog sidebar widgets (card/toolbar/pagination nu CSS Cardlayout.css ma chhe) */
+
+.ct-sidebar {
+  padding-top: 40px;
+  padding-left: 6%;
+}
+
+.ct-widget {
+  margin-bottom: 44px;
+}
+
+.ct-widget-title {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0 0 26px;
+}
+
+/* Collections links */
+.ct-links li {
+  margin-bottom: 18px;
+}
+
+.ct-links a {
+  color: #222;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.ct-links a:hover {
+  color: #72bef7;
+}
+
+/* Size */
+.ct-sizes {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ct-size {
+  min-width: 38px;
+  height: 34px;
+  padding: 0 10px;
+  background: #f5f5f5;
+  border: 1px solid transparent;
+  font-family: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.ct-size:hover,
+.ct-size.active {
+  background: #fff;
+  border-color: #72bef7;
+  color: #72bef7;
+}
+
+/* Color */
+.ct-colors {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ct-color {
+  width: 24px;
+  height: 24px;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px #ddd;
+  cursor: pointer;
+  padding: 0;
+}
+
+.ct-color:hover,
+.ct-color.active {
+  box-shadow: 0 0 0 2px #72bef7;
+}
+
+/* Banner */
+.ct-banner {
+  position: relative;
+  display: block;
+  text-decoration: none;
+  color: #000;
+}
+
+.ct-banner-img {
+  width: 100%;
+  aspect-ratio: 377 / 503;
+  background: #f1f1f1 url("/img/banner/new.jpg") center / cover no-repeat;
+}
+
+.ct-banner-caption {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.ct-banner-caption h3 {
+  font-size: 1.15rem;
+  font-weight: 500;
+  margin: 0 0 4px;
+}
+
+.ct-banner-caption p {
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+/* Sidebar products */
+.ct-side-products li {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.ct-side-img {
+  flex-shrink: 0;
+  width: 70px;
+  height: 70px;
+  background: #f5f5f5;
+}
+
+.ct-side-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ct-side-name {
+  display: block;
+  color: #222;
+  font-size: 0.85rem;
+  text-decoration: none;
+  margin-bottom: 4px;
+}
+
+.ct-side-name:hover {
+  color: #72bef7;
+}
+
+.ct-side-price {
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+}
+
+.ct-view-btn {
+  display: inline-block;
+  background: #72bef7;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  text-decoration: none;
+}
+
+.ct-view-btn:hover {
+  background: #55abee;
+  color: #fff;
+}
+
+/* Back to top */
+.ct-top {
+  position: fixed;
+  right: 24px;
+  bottom: 40px;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: #72bef7;
+  color: #fff;
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 50;
+}
+
+.ct-top:hover {
+  background: #55abee;
+}
+
+@media (max-width: 991px) {
+  .ct-sidebar {
+    padding: 20px 12px 0;
+  }
+
+  .ct-banner-img {
+    aspect-ratio: 16 / 9;
+  }
+}

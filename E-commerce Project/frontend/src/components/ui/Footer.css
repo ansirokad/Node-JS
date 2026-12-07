@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&display=swap");
+
+.site-footer {
+  font-family: "Montserrat", sans-serif;
+  color: #222;
+}
+
+/* Newsletter */
+.newsletter-bar {
+  background-color: #72bef7;
+}
+
+.newsletter-text {
+  color: #fff;
+  font-weight: 400;
+  font-size: 1.35rem;
+}
+
+.newsletter-input {
+  background-color: #f9f9f9;
+  border: none;
+  height: 47px;
+  font-size: 0.9rem;
+}
+
+.newsletter-input:focus {
+  box-shadow: none;
+  background-color: #fff;
+}
+
+.newsletter-btn {
+  background-color: #4a4a4a;
+  color: #fff;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+  padding: 0 45px;
+  height: 47px;
+}
+
+.newsletter-btn:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+/* Main footer */
+.footer-main {
+  padding-top: 80px;
+  padding-bottom: 60px;
+}
+
+.footer-title {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 400;
+  font-size: 1rem;
+  margin-bottom: 28px;
+}
+
+.footer-about {
+  font-size: 0.78rem;
+  line-height: 1.6;
+  max-width: 270px;
+}
+
+.footer-links li {
+  margin-bottom: 9px;
+}
+
+.footer-links a {
+  color: #222;
+  font-size: 0.78rem;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Bottom bar */
+.footer-bottom {
+  background-color: #f7f7f7;
+  font-size: 0.85rem;
+}

@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&display=swap");
+
+.categories {
+  font-family: "Montserrat", sans-serif;
+}
+
+.cat-card {
+  gap: 14px;
+}
+
+.cat-img {
+  width: 242px;
+  height: 242px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.cat-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.cat-content li {
+  line-height: 29px;
+}
+
+.cat-content li a {
+  color: #222;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.cat-content li a:hover {
+  color: #72bef7;
+}
+
+.cat-see-all {
+  margin-top: 14px;
+  color: #222;
+  font-size: 0.95rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.cat-see-all:hover {
+  color: #72bef7;
+}
+
+/* Button */
+.cat-btn {
+  background-color: #72bef7;
+  color: #fff;
+  font-size: 0.75rem;
+  letter-spacing: 1.5px;
+  padding: 18px 36px;
+  border-radius: 3px;
+}
+
+.cat-btn:hover {
+  background-color: #55abee;
+  color: #fff;
+}
+
+/* Nana screen ma image nani */
+@media (max-width: 575px) {
+  .cat-img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .cat-content li {
+    line-height: 24px;
+  }
+
+  .cat-content li a {
+    font-size: 0.8rem;
+  }
+}
