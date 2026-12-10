@@ -2,6 +2,7 @@ import { useState, useMemo, useEffect } from "react";
 import { Link, useParams, useLocation } from "react-router-dom";
 import { FaThLarge, FaList } from "react-icons/fa";
 import "../components/ui/Cardlayout.css";
+import axios from "axios";
 
 // Sidebar na collections
 const collections = [
@@ -16,7 +17,7 @@ const collections = [
 ];
 
 // data = App.jsx mathi aavelo products no array
-export default function Cardlayout({ data = [] }) {
+export default function Cardlayout({ data = [] , title = ""}) {
   const params = useParams();
   const location = useLocation();
 
@@ -45,6 +46,38 @@ export default function Cardlayout({ data = [] }) {
 
   const totalPages = Math.max(Math.ceil(items.length / perPage), 1);
   const visible = items.slice((page - 1) * perPage, page * perPage);
+
+
+
+
+
+
+const [alldata,setAlldata] = useState([]);
+const API = "http://localhost:3000/getproducts"
+
+    useEffect(() => {
+
+      async function data() {
+        const response = await axios.get(API);
+        if (response.status == 200) {
+          setAlldata(response.data.allProducts);
+        }
+      }
+      data();
+    }, [])
+
+const handleLogic = ()=>{
+  const title = "Goods for Children";
+  const filterdata = alldata.filter((products)=>{
+    return products.category.categoryname == title
+  });
+  console.log(filterdata)
+  
+}
+
+useEffect (()=>{
+  handleLogic();
+},[])
 
   return (
     <main className="cd-page container-fluid px-3 px-lg-5 pb-5">

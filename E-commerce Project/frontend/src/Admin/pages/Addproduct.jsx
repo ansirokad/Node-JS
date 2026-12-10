@@ -60,6 +60,7 @@ export default function AddProduct({ onAdd }) {
 
 
   const API = "http://localhost:3000/allcategory";
+  const API2 = "http://localhost:3000/addproduct"
 
   useEffect(() => {
     async function data() {
@@ -72,9 +73,8 @@ export default function AddProduct({ onAdd }) {
   }, [])
 
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    console.log(formdata)
+  const handleSubmit = async () => {
+   await axios.post(API2,formdata)
   }
 
   return (
@@ -113,7 +113,7 @@ export default function AddProduct({ onAdd }) {
                 {
                   category.map((element, index) => {
                     return (
-                      <option key={index} value={element.categoryname}>{element.categoryname}</option>
+                      <option key={index} value={element._id}>{element.categoryname}</option>
                     )
                   })
                 }

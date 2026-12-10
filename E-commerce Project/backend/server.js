@@ -23,16 +23,16 @@ mongoose.connect(process.env.MONGODB_URI).then(() => {
 const categorySchema = mongoose.Schema({
     categoryname: {
         type: String,
-        require: true,
-        unique :true
+        required: true,
+        unique: true
     },
     image: {
         type: String,
-        require: true
+        required: true
     },
     description: {
         type: String,
-        require: true,
+        required: true,
     }
 });
 
@@ -41,49 +41,52 @@ const category = mongoose.model("category", categorySchema);
 // product
 
 const productShema = mongoose.Schema({
-        title: {
+    name: {
         type: String,
-        require: true,
-        unique :true
+        required: true
     },
     image: {
         type: String,
-        require: true
+        required: true
     },
     price: {
         type: String,
-        require: true,
+        required: true,
     },
-    category:{
-        type : mongoose.Schema.ObjectId,
-        ref : "category",
+    stock: {
+        type: String,
+        required: true,
+    },
+    category: {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: "category"
     }
-})
+}, { timestamps: true })
 
 const Product = mongoose.model("product", productShema);
 
 
 // Add Category
-app.get("/addcategory",async(req,res)=>{
+app.get("/addcategory", async (req, res) => {
     await category.create({
-        categoryname : "Office Products",
-        image : "https://blog.a2boffice.co.uk/wp-content/uploads/2026/05/How-to-Choose-Office-Stationery-0514-800x800.webp",
-        description : "Office Products"
+        categoryname: "Pet Supplies",
+        image: "https://www.instacart.com/image-server/www.instacart.com/assets/domains/store_configuration/creative_asset/1672/Bi8K2CMBTgy2SV3FLgrX_2114594e-692c-4fce-a3f0-455ac38fac95.jpg",
+        description: "Pet Supplies"
     })
     res.status(200).json({
-        msg : "Category created successfully",
+        msg: "Category created successfully",
         category
     })
 })
 
 // All category
 
-app.get("/allcategory",async(req,res)=>{
-     const allcategory = await category.find();
-         res.status(200).json({
-            msg: "All categories fetched successfully",
-            allcategory
-        });
+app.get("/allcategory", async (req, res) => {
+    const allcategory = await category.find();
+    res.status(200).json({
+        msg: "All categories fetched successfully",
+        allcategory
+    });
 })
 // const user = {
 //     username: "Ansi",
@@ -102,6 +105,28 @@ app.get("/allcategory",async(req,res)=>{
 
 //     res.json({ msg : "admin created successfully"})
 // })
+
+
+// Add product
+
+app.post("/addproduct", async (req, res) => {
+    const productdata = await Product.create(req.body);
+    console.log(productdata);
+
+      res.status(200).json({
+    msg :"Product added successfully"
+  })
+})
+
+// Get All Product
+
+app.get("/getproducts",async(req,res)=>{
+    const allProducts = await Product.find().populate("category");
+    res.json({
+        msg : "All Product",
+        allProducts
+    })
+})
 
 
 app.listen(process.env.PORT, () => {
