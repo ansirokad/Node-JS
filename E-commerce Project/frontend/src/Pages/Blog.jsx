@@ -1,3 +1,4 @@
+
 import { Link, useSearchParams } from "react-router-dom";
 import { FaTag } from "react-icons/fa";
 import "../components/ui/Blog.css";
@@ -14,14 +15,50 @@ const categories = [
   { slug: "office-products", title: "Office Products" },
 ];
 
-// Sidebar na Blog Tags
 const allTags = [
-  "Accessories", "Clothing", "Computers", "Food", "Furniture", "Gift Baskets",
-  "Health and Beauty", "Home and Decor", "Jewelry", "Office Products",
-  "Pet Supplies", "Sport and Fitness",
+  "Accessories", "Clothing", "Computers", "Food", "Furniture",
+  "Gift Baskets", "Health and Beauty", "Home and Decor",
+  "Jewelry", "Office Products", "Pet Supplies", "Sport and Fitness",
 ];
 
-// Blog ane BlogDetail banne ma vaprai chhe
+
+const BLOG_POSTS = [
+  {
+    id: 1,
+    slug: "improve-your-shopping-experience",
+    title: "Improve Your Shopping Experience with Our Online Store",
+    image: "/img/blog/blog1.png",
+    excerpt:
+      "Discover a smarter and easier way to shop online. Our store offers a wide range of products, including fashion accessories, home decor, electronics, beauty products, and more. Explore different collections, compare products, and find everything you need in one place. Enjoy a smooth and convenient shopping experience with our online store.",
+    date: "December 11, 2026",
+    comments: 0,
+    tags: ["Accessories", "Clothing", "Computers", "Home and Decor"],
+  },
+  {
+    id: 2,
+    slug: "explore-our-product-collections",
+    title: "Explore Our Wide Range of Product Collections",
+    image: "/img/blog/blog2.png",
+    excerpt:
+      "Find everything you need from our exclusive product collections. Whether you are looking for stylish clothing, beautiful furniture, electronics, gifts, or daily essentials, we have something for everyone. Our goal is to make online shopping simple, convenient, and enjoyable.",
+    date: "December 11, 2026",
+    comments: 2,
+    tags: ["Furniture", "Gift Baskets", "Jewelry", "Food"],
+  },
+  {
+    id: 3,
+    slug: "shop-smart-and-save-your-time",
+    title: "Shop Smart and Save Your Time",
+    image: "/img/blog/blog3.png",
+    excerpt:
+      "Online shopping makes your life easier by bringing your favorite products directly to your fingertips. Browse different categories, discover new products, and choose the items that match your needs. Save your valuable time and enjoy a comfortable shopping experience from anywhere.",
+    date: "December 11, 2026",
+    comments: 0,
+    tags: ["Office Products", "Health and Beauty", "Sport and Fitness"],
+  },
+];
+
+
 export function BlogSidebar() {
   return (
     <aside className="col-12 col-lg-3 bl-sidebar">
@@ -56,13 +93,15 @@ export function BlogSidebar() {
   );
 }
 
-// data = App.jsx mathi aavelo posts no array
-export default function Blog({ data = [] }) {
+export default function Blog() {
   const [params] = useSearchParams();
   const tag = params.get("tag");
 
-  const posts = Array.isArray(data) ? data : [];
-  const shown = tag ? posts.filter((p) => (p.tags || []).includes(tag)) : posts;
+  const posts = BLOG_POSTS;
+
+  const shown = tag
+    ? posts.filter((p) => (p.tags || []).includes(tag))
+    : posts;
 
   return (
     <main className="bl-page container-fluid px-3 px-lg-5 pb-5">
@@ -80,7 +119,7 @@ export default function Blog({ data = [] }) {
             <p className="text-center py-5">Koi post malyo nahi.</p>
           ) : (
             shown.map((post) => (
-              <article key={post.slug} className="bl-post">
+              <article key={post.id} className="bl-post">
                 <Link to={`/blog/${post.slug}`} className="bl-post-img">
                   <img src={post.image} alt={post.title} />
                 </Link>
@@ -95,7 +134,7 @@ export default function Blog({ data = [] }) {
                   <p className="bl-post-meta">
                     <span className="bl-date">{post.date}</span>
                     <Link to={`/blog/${post.slug}`} className="bl-comments">
-                      {(post.comments || []).length} comments
+                      {post.comments} comments
                     </Link>
                   </p>
 

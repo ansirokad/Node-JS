@@ -173,6 +173,252 @@
   color: #fff;
 }
 
+
+/* =====================================
+   PRODUCT INFORMATION
+===================================== */
+
+.cd-info {
+  padding: 0;
+}
+
+.cd-name {
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 18px 0 8px;
+  line-height: 1.5;
+}
+
+.cd-price {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 12px;
+}
+
+.cd-old {
+  color: #999;
+  text-decoration: line-through;
+  font-size: 0.9rem;
+}
+
+.cd-dash {
+  color: #777;
+}
+
+/* =====================================
+   PRODUCT BUTTONS
+===================================== */
+
+.cd-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.cd-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 13px;
+  background: #72bef7;
+  border: 1px solid #72bef7;
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.85rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cd-btn:hover {
+  background: #55abee;
+  border-color: #55abee;
+  color: #fff;
+}
+
+.cd-btn-disabled {
+  background: #999;
+  border-color: #999;
+  cursor: not-allowed;
+}
+
+.cd-icon {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #1681e8;
+  font-size: 1.25rem;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.cd-icon:hover {
+  color: #72bef7;
+  transform: scale(1.15);
+}
+
+/* =====================================
+   PRODUCT IMAGE
+===================================== */
+
+.cd-img {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: #f8f8f8;
+}
+
+.cd-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  mix-blend-mode: normal;
+}
+
+.cd-img .img-2 {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: 0.4s ease;
+}
+
+.cd-card:hover .cd-img .img-2 {
+  opacity: 1;
+}
+
+.cd-card.list .cd-img {
+  width: 220px;
+  height: 220px;
+  aspect-ratio: auto;
+}
+
+.cd-card.list .cd-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.cd-desc {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: #666;
+}
+
+/* =====================================
+   PAGINATION
+===================================== */
+
+.cd-pagination-wrap {
+  margin-top: 35px;
+  margin-bottom: 35px;
+}
+
+.cd-page-text {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.cd-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 25px;
+}
+
+.cd-pagination button {
+  min-width: 42px;
+  width: auto;
+  height: 48px;
+  padding: 0 15px;
+  border: 1px solid #ddd;
+  background: #fff;
+  color: #222;
+  font-family: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: 0.3s ease;
+}
+
+.cd-pagination button.active {
+  background: #72bef7;
+  border-color: #72bef7;
+  color: #fff;
+}
+
+.cd-pagination button:hover:not(:disabled) {
+  background: #72bef7;
+  border-color: #72bef7;
+  color: #fff;
+}
+
+.cd-pagination button:disabled {
+  color: #bbb;
+  cursor: not-allowed;
+  background: #f8f8f8;
+}
+
+/* Previous and Next */
+.cd-pagination .cd-prev-next {
+  min-width: 105px;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 576px) {
+  .cd-links {
+    gap: 5px;
+  }
+
+  .cd-btn {
+    padding: 8px 10px;
+    font-size: 0.75rem;
+  }
+
+  .cd-card.list {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cd-card.list .cd-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  .cd-pagination {
+    gap: 5px;
+  }
+
+  .cd-pagination button {
+    min-width: 35px;
+    height: 40px;
+    padding: 0 9px;
+  }
+
+  .cd-pagination .cd-prev-next {
+    min-width: 75px;
+  }
+}
+
+
 /* Mobile */
 @media (max-width: 991px) {
   .cd-sidebar {

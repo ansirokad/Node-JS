@@ -66,6 +66,31 @@ const productShema = mongoose.Schema({
 const Product = mongoose.model("product", productShema);
 
 
+const blogSchema = mongoose.Schema({
+    title: {
+        type: String,
+        required: true
+    },
+    image: {
+        type: String,
+        required: true
+    },
+    description: {
+        type: String,
+        required: true
+    },
+    content: {
+        type: String,
+        required: true
+    },
+    date: {
+        type: String,
+        required: true
+    }
+});
+
+const Blog = mongoose.model("blog", blogSchema);
+
 // Add Category
 app.get("/addcategory", async (req, res) => {
     await category.create({
@@ -127,6 +152,7 @@ app.get("/getproducts",async(req,res)=>{
         allProducts
     })
 })
+
 
 
 app.listen(process.env.PORT, () => {

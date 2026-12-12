@@ -9,7 +9,7 @@ const NAV_ITEMS = [
   { label: "Catalog", path: "/catalog" },
   { label: "Sale", path: "/sale" },
   { label: "Blog", path: "/blog" },
-  { label: "About Us", path: "/about" },
+  { label: "About Us", path: "/aboutUs" },
 ];
 
 export default function Header({ cartCount = 0 }) {

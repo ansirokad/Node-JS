@@ -6,7 +6,6 @@ import {
 } from "react-icons/fa";
 import "../components/ui/ProductDetail.css";
 
-// slug mathi collection nu naam
 const collectionNames = {
   "clothing-and-accessories": "Clothing and Accessories",
   "computers-and-printers": "Computers and Printers",
@@ -20,7 +19,6 @@ const collectionNames = {
 
 const money = (n) => `$${Number(n).toFixed(2)}`;
 
-// data = App.jsx mathi aavelo badha products no array
 export default function Productdetail({ data = [] }) {
   const { id } = useParams();
   const list = Array.isArray(data) ? data : [];
@@ -29,7 +27,6 @@ export default function Productdetail({ data = [] }) {
   const [qty, setQty] = useState(1);
   const [active, setActive] = useState(0);
 
-  // Bijo product khule to qty ane image reset karo
   useEffect(() => {
     setQty(1);
     setActive(0);
@@ -61,7 +58,7 @@ export default function Productdetail({ data = [] }) {
   return (
     <main className="pd-page container-fluid px-3 px-lg-5 pb-5">
       <div className="row g-4">
-        {/* Thumbnails */}
+      
         <div className="col-3 col-lg-2 order-2 order-lg-1">
           <div className="pd-thumbs">
             {images.map((src, i) => (
@@ -77,14 +74,11 @@ export default function Productdetail({ data = [] }) {
           </div>
         </div>
 
-        {/* Main image */}
         <div className="col-9 col-lg-5 order-1 order-lg-2">
           <div className="pd-main-img">
             <img src={images[active]} alt={product.title} />
           </div>
         </div>
-
-        {/* Info */}
         <div className="col-12 col-lg-5 order-3">
           <h1 className="pd-title">{product.title}</h1>
 

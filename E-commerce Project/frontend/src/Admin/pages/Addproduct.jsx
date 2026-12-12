@@ -72,7 +72,6 @@ export default function AddProduct({ onAdd }) {
     data();
   }, [])
 
-
   const handleSubmit = async () => {
    await axios.post(API2,formdata)
   }

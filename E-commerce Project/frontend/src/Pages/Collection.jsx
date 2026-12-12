@@ -26,7 +26,7 @@ export default function Collection() {
         {collections.map((c) => (
           <div key={c._id} className="col-6 col-md-4 col-lg-3">
             <div className="collection-card">
-              <Link to={`/collections/${c._id}`} className="collection-img">
+              <Link to={`/collections/${c.description}`} className="collection-img">
                 <img src={c.image} alt={c.categoryname} />
               </Link>
 

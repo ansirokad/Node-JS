@@ -1,3 +1,4 @@
+
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&display=swap");
 
 .categories {
@@ -46,22 +47,31 @@
   color: #72bef7;
 }
 
-/* Button */
-.cat-btn {
-  background-color: #72bef7;
-  color: #fff;
-  font-size: 0.75rem;
-  letter-spacing: 1.5px;
-  padding: 18px 36px;
-  border-radius: 3px;
+/* See All Categories Button */
+.categories .text-center .cat-btn {
+  background: #72bce9 !important;
+  color: #fff !important;
+  width: 268px;
+  height: 54px;
+  padding: 0;
+  border: none !important;
+  border-radius: 7px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: none !important;
 }
 
-.cat-btn:hover {
-  background-color: #55abee;
-  color: #fff;
+.categories .text-center .cat-btn:hover {
+  background: #55aee3 !important;
+  color: #fff !important;
 }
 
-/* Nana screen ma image nani */
 @media (max-width: 575px) {
   .cat-img {
     width: 120px;

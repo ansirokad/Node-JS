@@ -1,0 +1,87 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap");
+
+.brand-section {
+  margin: 25px 48px;
+  padding: 65px 55px 90px;
+  background: #f8f8f8;
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+}
+
+.brand-heading {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 35px;
+  color: #111;
+}
+
+.brand-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  row-gap: 35px;
+  column-gap: 30px;
+}
+
+.brand-item {
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-item img {
+  max-width: 190px;
+  max-height: 65px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  transition: 0.3s ease;
+}
+
+.brand-item img:hover {
+  transform: scale(1.08);
+}
+
+.brand-button {
+  margin-top: 35px;
+}
+
+.brand-button a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 225px;
+  height: 51px;
+  background: #72bce9;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.brand-button a:hover {
+  background: #55aee3;
+}
+
+@media (max-width: 768px) {
+  .brand-section {
+    margin: 20px 15px;
+    padding: 40px 15px;
+  }
+
+  .brand-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 10px;
+  }
+
+  .brand-item img {
+    max-width: 130px;
+    max-height: 55px;
+  }
+}

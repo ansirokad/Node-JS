@@ -1,37 +1,42 @@
+
 import { useState, useEffect } from "react";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import "./ui/HeroSection.css";
 
 const slides = [
-  "/img/slide1.png",
-  "/img/slide2.png",
-  "/img/slide3.png",
+  "/img/slide/slide1.png",
+  "/img/slide/slide2.png",
+  "/img/slide/slide3.png",
 ];
 
 export default function Hero() {
   const [current, setCurrent] = useState(0);
 
-  const next = () =>
+  const next = () => {
     setCurrent((prev) => (prev + 1) % slides.length);
+  };
 
-  const prev = () =>
+  const prev = () => {
     setCurrent((prev) =>
       (prev - 1 + slides.length) % slides.length
     );
+  };
 
   useEffect(() => {
-    const timer = setInterval(next, 4000);
+    const timer = setInterval(() => {
+      setCurrent((prev) => (prev + 1) % slides.length);
+    }, 4000);
 
     return () => clearInterval(timer);
-  }, [current]);
+  }, []);
 
   return (
     <section className="hero">
       <div className="container-fluid h-100">
         <div className="row h-100 align-items-center">
 
-          {/* Text */}
-          <div className="col-12 col-lg-6 hero-text order-2 order-lg-1">
+          {/* Left Text */}
+          <div className="col-12 col-lg-6 hero-text">
             <h1 className="hero-title">
               We Ship Over 45 Million Products Worldwide
             </h1>
@@ -41,19 +46,18 @@ export default function Hero() {
             </a>
           </div>
 
-          {/* Background Image Slider */}
-          <div className="col-12 col-lg-6 h-100 position-relative order-1 order-lg-2">
+          {/* Right Image Slider */}
+          <div className="col-12 col-lg-6 hero-image-box">
 
             <div className="hero-slider">
               {slides.map((src, index) => (
-                <div
+                <img
                   key={index}
+                  src={src}
+                  alt="Featured product"
                   className={`hero-img ${
                     index === current ? "active" : ""
                   }`}
-                  style={{
-                    backgroundImage: `url(${src})`,
-                  }}
                 />
               ))}
             </div>

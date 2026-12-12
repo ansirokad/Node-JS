@@ -4,6 +4,7 @@ import DealsToday from "../components/DealsToday.jsx"
 import Gift from "../components/Gift.jsx"
 import Seller from "../components/Seller.jsx"
 import MostView from "../components/Mostview.jsx";
+import Brand from "../components/Brand.jsx";
 
 function Home(){
     return(
@@ -14,6 +15,7 @@ function Home(){
         <Gift/>
         <Seller/>
         <MostView/>
+        <Brand/>
         </>
     )
 }
