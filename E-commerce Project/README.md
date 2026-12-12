@@ -1,4 +1,3 @@
-`
 # 🛍️ E-Commerce Website
 
 A modern and responsive **E-Commerce Website** built using React.js, Node.js, Express.js, and MongoDB. This project provides an attractive shopping interface where users can explore products, browse collections, view product details, and discover special offers.
@@ -257,4 +256,3 @@ Watch the complete project demonstration:
 [▶️ Click Here to Watch Project Demo](https://drive.google.com/file/d/1Auzxl5wUTcmzJGApuXuoZ4VhW-QMztcx/view?usp=sharing)
 
 ---
-`
