@@ -201,51 +201,51 @@ The main purpose of this project is to develop a full-stack E-Commerce applicati
 ## 📸 Project Screenshots
 
 ### 🏠 Home Page
-![Home Page](./screenshots/Hero1.png)
-![Home Page](./screenshots/hero2.png)
-![Home Page](./screenshots/hero3.png)
-![Home Page](./screenshots/hero4.png)
+![Home Page](./ScreenShots//Hero1.png)
+![Home Page](./ScreenShots/hero2.png)
+![Home Page](./ScreenShots/hero3.png)
+![Home Page](./ScreenShots/hero4.png)
 
 ### Footer
-![Footer Page](./screenshots/footer.png)
+![Footer Page](./ScreenShots/footer.png)
 
 ### 📂 Collections Page
-![Collections Page](./screenshots/colection1.png)
-![Collections Page](./screenshots/collection2.png)
-![Collections Page](./screenshots/clothing-and-accessories.png)
-![Collections Page](./screenshots/computer-and-printers.png)
-![Collections Page](./screenshots/food-and-gift.png)
-![Collections Page](./screenshots/furniture.png)
-![Collections Page](./screenshots/home-and-decore.png)
+![Collections Page](./ScreenShots/colection1.png)
+![Collections Page](./ScreenShots/collection2.png)
+![Collections Page](./ScreenShots/clothing-and-accessories.png)
+![Collections Page](./ScreenShots/computer-and-printers.png)
+![Collections Page](./ScreenShots/food-and-gift.png)
+![Collections Page](./ScreenShots/furniture.png)
+![Collections Page](./ScreenShots/home-and-decore.png)
 
 ### 🛍️ Product Catalog
-![Product Catalog](./screenshots/catalog.png)
+![Product Catalog](./ScreenShots/catalog.png)
 
 ### 🔥 Sale Page
-![Sale Page](./screenshots/sale1.png)
+![Sale Page](./ScreenShots/sale1.png)
 
 ### 📰 Blog Page
-![Blog Page](./screenshots/blog1.png)
+![Blog Page](./ScreenShots/blog1.png)
 
 ### ℹ️ About Us Page
-![About Us](./screenshots/about1.png)
+![About Us](./ScreenShots/about1.png)
 
 ### ⚙️ Admin Panel
-![Admin Panel](./screenshots/admin.png)
+![Admin Panel](./ScreenShots/admin.png)
 
 ### ☁️ MongoDB Atlas
 
 **Database Overview**
 
-![MongoDB Atlas](./Screenshots/atlas1.png)
+![MongoDB Atlas](./ScreenShots/atlas1.png)
 
 **Categories Collection**
 
-![Categories](./Screenshots/atlas2.png)
+![Categories](./ScreenShots/atlas2.png)
 
 **Products Collection**
 
-![Products](./Screenshots/atlas3.png)
+![Products](./ScreenShots/atlas3.png)
 
 ---
 
